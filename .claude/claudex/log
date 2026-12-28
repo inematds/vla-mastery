@@ -1,0 +1,60 @@
+[2026-06-01T12:03:18Z] Hook fired. Input bytes: 2145
+[2026-06-01T12:03:18Z] ERR trap at line 67; failing open
+[2026-06-03T04:21:35Z] Hook fired. Input bytes: 1738
+[2026-06-03T04:21:35Z] ERR trap at line 67; failing open
+[2026-06-03T04:35:47Z] Hook fired. Input bytes: 1638
+[2026-06-03T04:35:47Z] ERR trap at line 67; failing open
+[2026-06-03T04:36:57Z] Hook fired. Input bytes: 1672
+[2026-06-03T04:36:57Z] ERR trap at line 67; failing open
+[2026-10-19T09:46:25Z] Hook fired. Input bytes: 3843
+[2026-10-19T09:46:25Z] ERR trap at line 69; failing open
+[2026-10-19T09:46:33Z] Hook fired. Input bytes: 7123
+[2026-10-19T09:46:33Z] ERR trap at line 69; failing open
+[2026-10-19T09:46:35Z] Hook fired. Input bytes: 7905
+[2026-10-19T09:46:35Z] ERR trap at line 69; failing open
+[2026-10-19T09:46:40Z] Hook fired. Input bytes: 10234
+[2026-10-19T09:46:40Z] ERR trap at line 69; failing open
+[2026-10-19T09:46:41Z] Hook fired. Input bytes: 3826
+[2026-10-19T09:46:41Z] ERR trap at line 69; failing open
+[2026-10-19T09:46:54Z] Hook fired. Input bytes: 5031
+[2026-10-19T09:46:54Z] ERR trap at line 69; failing open
+[2026-10-19T09:46:56Z] Hook fired. Input bytes: 4391
+[2026-10-19T09:46:56Z] ERR trap at line 69; failing open
+[2026-10-19T09:47:03Z] Hook fired. Input bytes: 7374
+[2026-10-19T09:47:03Z] ERR trap at line 69; failing open
+[2026-10-19T09:47:04Z] Hook fired. Input bytes: 7127
+[2026-10-19T09:47:04Z] ERR trap at line 69; failing open
+[2026-10-19T09:47:13Z] Hook fired. Input bytes: 635
+[2026-10-19T09:47:13Z] ERR trap at line 69; failing open
+[2026-10-19T09:47:15Z] Hook fired. Input bytes: 6490
+[2026-10-19T09:47:15Z] ERR trap at line 69; failing open
+[2026-10-19T09:47:16Z] Hook fired. Input bytes: 7094
+[2026-10-19T09:47:16Z] ERR trap at line 69; failing open
+[2026-10-19T09:47:31Z] Hook fired. Input bytes: 3959
+[2026-10-19T09:47:31Z] ERR trap at line 69; failing open
+[2026-10-19T09:47:38Z] Hook fired. Input bytes: 7378
+[2026-10-19T09:47:38Z] ERR trap at line 69; failing open
+[2026-10-19T09:47:47Z] Hook fired. Input bytes: 8055
+[2026-10-19T09:47:47Z] ERR trap at line 69; failing open
+[2026-10-19T09:47:47Z] Hook fired. Input bytes: 3980
+[2026-10-19T09:47:47Z] ERR trap at line 69; failing open
+[2026-10-19T09:47:49Z] Hook fired. Input bytes: 10433
+[2026-10-19T09:47:49Z] ERR trap at line 69; failing open
+[2026-10-19T09:48:02Z] Hook fired. Input bytes: 4645
+[2026-10-19T09:48:02Z] ERR trap at line 69; failing open
+[2026-10-19T09:48:03Z] Hook fired. Input bytes: 5173
+[2026-10-19T09:48:03Z] ERR trap at line 69; failing open
+[2026-10-19T09:48:10Z] Hook fired. Input bytes: 7567
+[2026-10-19T09:48:10Z] ERR trap at line 69; failing open
+[2026-10-19T09:48:13Z] Hook fired. Input bytes: 7375
+[2026-10-19T09:48:13Z] ERR trap at line 69; failing open
+[2026-10-19T09:48:18Z] Hook fired. Input bytes: 629
+[2026-10-19T09:48:18Z] ERR trap at line 69; failing open
+[2026-10-19T09:48:24Z] Hook fired. Input bytes: 6562
+[2026-10-19T09:48:24Z] ERR trap at line 69; failing open
+[2026-10-19T09:48:25Z] Hook fired. Input bytes: 7159
+[2026-10-19T09:48:25Z] ERR trap at line 69; failing open
+[2026-10-19T09:48:58Z] Hook fired. Input bytes: 767
+[2026-10-19T09:48:58Z] ERR trap at line 69; failing open
+[2026-10-19T09:49:07Z] Hook fired. Input bytes: 769
+[2026-10-19T09:49:07Z] ERR trap at line 69; failing open
